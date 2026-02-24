@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Callback Function</h2>
+<button onclick="startProgram()">Click to Run</button>
+
+<p id="result"></p>
+
+<script>
+function addNumbers(a, b, callback) {
+  let sum = a + b;
+  callback(sum);
+}
+
+function showResult(result) {
+  document.getElementById("result").innerHTML = "Sum is: " + result;
+}
+
+function startProgram() {
+  addNumbers(5, 3, showResult);
+}
+</script>
+
+</body>
+</html>
+
+<!--
+Alogrithm;
+
+1. Start the program.
+2. Create a function that performs a task (for example: add two numbers).
+3. Create another function (callback) that will run after the task is completed.
+4. Call the first function and pass the callback function as a parameter.
+5. Display the result on the webpage.
+6. End the program.
+-->

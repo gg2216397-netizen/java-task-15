@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<!-- saved from url=(0064)file:///C:/Users/Gowtham/Desktop/java%20task%2015/algorithm.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Callback Function</h2>
+<button onclick="startProgram()">Click to Run</button>
+
+<p id="result"></p>
+
+<script>
+function addNumbers(a, b, callback) {
+  let sum = a + b;
+  callback(sum);
+}
+
+function showResult(result) {
+  document.getElementById("result").innerHTML = "Sum is: " + result;
+}
+
+function startProgram() {
+  addNumbers(5, 3, showResult);
+}
+</script>
+
+
+
+
+</body></html>
